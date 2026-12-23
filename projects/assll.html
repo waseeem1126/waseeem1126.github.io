@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <meta name="theme-color" content="#09090b">
+
+    <meta
+        name="description"
+        content="Animated Saudi Sign Language Library — Award-winning graduation project focused on accessibility and human-computer interaction."
+    >
+
+    <title>ASSLL | Waseem Khan</title>
+
+    <style>
+
+        /* ASSLL Project Cover */
+
+        body[data-project="assll"] .detail-cover.assll {
+            width: 100%;
+            height: auto;
+            padding: 0;
+            overflow: hidden;
+            border-radius: 20px;
+            background: #101819;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        body[data-project="assll"] .detail-cover.assll img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* Final Demo Section */
+
+        body[data-project="assll"] .v3-demo-section {
+            margin-top: 70px;
+            margin-bottom: 40px;
+        }
+
+        body[data-project="assll"] .v3-demo-preview {
+            padding: 0;
+            overflow: hidden;
+            border-radius: 18px;
+            background: #101819;
+        }
+
+        body[data-project="assll"] .v3-demo-preview img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: none;
+            object-fit: contain;
+        }
+
+        body[data-project="assll"] .v3-demo-card {
+            max-width: 950px;
+            margin-inline: auto;
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        body[data-project="assll"] .v3-demo-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(185,149,255,0.7);
+            box-shadow:
+                0 15px 40px rgba(0,0,0,0.45),
+                0 5px 35px rgba(145,81,238,0.25);
+        }
+
+        @media (max-width: 600px) {
+
+            body[data-project="assll"] .v3-demo-section {
+                margin-top: 40px;
+                margin-bottom: 24px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            body[data-project="assll"] .v3-demo-card {
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body data-project="assll">
+
+    <div id="app">
+
+        <noscript>
+            Please enable JavaScript to explore this project.
+        </noscript>
+
+    </div>
+
+    <script>
+
+        var portfolioRoot =
+            /\/projects\//i.test(location.pathname)
+                ? "../"
+                : "./";
+
+        (function () {
+
+            "use strict";
+
+            const app = document.getElementById("app");
+
+            const coverPath =
+                portfolioRoot + "assets/assll-cover.webp";
+
+            const demoPath =
+                portfolioRoot + "assets/assll-demo.webp";
+
+            const demoURL =
+                "https://assll.framer.website";
+
+
+            /* =====================================
+               UPDATE PROJECT IMAGES
+            ===================================== */
+
+            function loadImage(path, callback) {
+
+                const preload = new Image();
+
+                preload.onload = function () {
+                    callback(path);
+                };
+
+                preload.onerror = function () {
+                    console.warn(
+                        "ASSLL image not found:",
+                        path
+                    );
+                };
+
+                preload.src = path;
+
+            }
+
+
+            /* =====================================
+               UPDATE ASSLL PAGE
+            ===================================== */
+
+            function updateASSLLPage() {
+
+                const main = app.querySelector(".detail-page");
+
+                if (!main) return;
+
+                if (main.dataset.assllUpdated === "true") {
+                    return;
+                }
+
+                const cover =
+                    main.querySelector(".detail-cover.assll");
+
+                const demoSection =
+                    main.querySelector(".v3-demo-section");
+
+                if (!cover || !demoSection) return;
+
+                main.dataset.assllUpdated = "true";
+
+                const isArabic =
+                    document.documentElement.lang === "ar";
+
+
+                /* =================================
+                   CHANGE MAIN PROJECT COVER
+                ================================= */
+
+                const coverImage =
+                    cover.querySelector("img");
+
+                if (coverImage) {
+
+                    loadImage(coverPath, function (path) {
+
+                        if (!cover.isConnected) return;
+
+                        coverImage.src = path;
+
+                        coverImage.alt = isArabic
+                            ? "واجهات المكتبة المتحركة للغة الإشارة السعودية على الكمبيوتر والجوال"
+                            : "ASSLL responsive interfaces on desktop and mobile";
+
+                        if (
+                            window.PORTFOLIO &&
+                            window.PORTFOLIO.assets
+                        ) {
+
+                            window.PORTFOLIO.assets.assllNewCover =
+                                path;
+
+                            cover.dataset.image =
+                                "assllNewCover";
+
+                            cover.dataset.caption =
+                                coverImage.alt;
+
+                        }
+
+                    });
+
+                }
+
+
+                /* =================================
+                   CHANGE LIVE DEMO IMAGE
+                ================================= */
+
+                const demoCard =
+                    demoSection.querySelector(".v3-demo-card");
+
+                const demoImage =
+                    demoSection.querySelector(
+                        ".v3-demo-preview img"
+                    );
+
+                const demoHeading =
+                    demoSection.querySelector(
+                        ".v3-demo-heading h2"
+                    );
+
+                if (demoCard) {
+
+                    demoCard.href = demoURL;
+
+                    demoCard.target = "_blank";
+
+                    demoCard.rel =
+                        "noopener noreferrer";
+
+                }
+
+                if (demoHeading) {
+
+                    demoHeading.textContent = isArabic
+                        ? "جرّب المشروع"
+                        : "Check out the demo";
+
+                }
+
+                if (demoImage) {
+
+                    loadImage(demoPath, function (path) {
+
+                        if (!demoImage.isConnected) return;
+
+                        demoImage.src = path;
+
+                        demoImage.alt = isArabic
+                            ? "زيارة موقع المكتبة المتحركة للغة الإشارة السعودية"
+                            : "Visit the Animated Saudi Sign Language Library";
+
+                    });
+
+                }
+
+
+                /* =================================
+                   MOVE DEMO TO END OF PROJECT
+                ================================= */
+
+                const nextProject =
+                    main.querySelector(".next-project");
+
+                if (nextProject) {
+
+                    main.insertBefore(
+                        demoSection,
+                        nextProject
+                    );
+
+                } else {
+
+                    main.appendChild(demoSection);
+
+                }
+
+            }
+
+
+            /* =====================================
+               SYNC WITH LANGUAGE SWITCH
+            ===================================== */
+
+            let frame = 0;
+
+            function scheduleUpdate() {
+
+                if (frame) return;
+
+                frame = requestAnimationFrame(function () {
+
+                    frame = 0;
+
+                    updateASSLLPage();
+
+                });
+
+            }
+
+            const observer = new MutationObserver(
+                scheduleUpdate
+            );
+
+            observer.observe(app, {
+
+                childList: true,
+                subtree: true
+
+            });
+
+
+            /* =====================================
+               LOAD EXISTING PORTFOLIO SYSTEM
+            ===================================== */
+
+            const script =
+                document.createElement("script");
+
+            script.src =
+                portfolioRoot + "portfolio-v3.js";
+
+            script.onload = scheduleUpdate;
+
+            script.onerror = function () {
+
+                console.error(
+                    "portfolio-v3.js could not be loaded."
+                );
+
+            };
+
+            document.body.appendChild(script);
+
+        })();
+
+    </script>
+
+</body>
+
+</html>
