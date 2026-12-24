@@ -1043,12 +1043,12 @@
         }
 
         const sections = [
-            "home",
-            "work",
-            "about",
-            "experience",
-            "certificates"
-        ];
+    "home",
+    "about",
+    "work",
+    "experience",
+    "certificates"
+];
 
         let activeSection = "home";
 
@@ -1528,9 +1528,9 @@ data.ar.projects.find(
     p => p.id === "assll"
 ).cover = "assllNewCover";
 
-
 await loadScript("portfolio-v4.js");
-
+await loadScript("portfolio-v5.js");
+await loadScript("portfolio-v6.js");
 
         const observer = new MutationObserver(function () {
             enhancePage(data);

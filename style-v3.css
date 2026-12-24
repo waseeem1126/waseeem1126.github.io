@@ -875,3 +875,21 @@ html[lang="ar"] .v3-demo-heading h2 {
     background: transparent;
     border-radius: 0;
 }
+
+
+
+
+/* Center the last project card on desktop */
+@media (min-width: 821px) {
+    #work .design-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    #work .design-grid > .project-card {
+        grid-column: span 2;
+    }
+
+    #work .design-grid > .project-card:last-child:nth-child(odd) {
+        grid-column: 2 / span 2;
+    }
+}
