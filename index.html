@@ -1,46 +1,162 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<!doctype html>
+<html data-edition="athar" data-theme="dark" lang="ar" dir="rtl">
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1"
-    >
-
-    <meta
-        name="description"
-        content="Waseem Yahya Khan — Human-Computer Interaction graduate, UI/UX designer and data analytics enthusiast."
-    >
-
-    <meta name="theme-color" content="#09090b">
-
-    <title>Waseem Yahya Khan | Portfolio</title>
-
-    <script src="portfolio-v3.js" defer></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وسيم | مصمم تجربة وواجهة المستخدم</title>
+  <meta name="description" content="خريج تفاعل الإنسان مع الحاسب. أصمّم خدمات رقمية يسهل الوصول إليها، وأحوّل البيانات إلى لوحات تُقرأ بوضوح.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="en/index.html">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ws8-athar')||'dark'}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
 </head>
-
-<body data-project="">
-
-    <div id="app">
-
-        <main class="container static-fallback">
-
-            <h1>Waseem Yahya Khan</h1>
-
-            <p>HCI Graduate &amp; UI/UX Designer</p>
-
-            <noscript>
-                Please enable JavaScript to explore the portfolio.
-            </noscript>
-
-        </main>
-
+<body>
+<a class="skip" href="#main">انتقل للمحتوى</a>
+<header class="bar">
+ <div class="wrap bar-in">
+  <a class="brand" href="#home" aria-label="وسيم · الرئيسية"><svg aria-hidden="true" class="sparkle" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0C21.8 14.6 25.4 18.2 40 20 25.4 21.8 21.8 25.4 20 40 18.2 25.4 14.6 21.8 0 20 14.6 18.2 18.2 14.6 20 0Z"/></svg><b>وسيم</b></a>
+  <nav id="navigation" aria-label="التنقل الرئيسي">
+   <a href="#home" data-section="home" aria-current="location">الرئيسية</a>
+   <a href="#work" data-section="work">المشاريع</a>
+   <a href="#about" data-section="about">عني</a>
+   <a href="#experience" data-section="experience">الخبرات</a>
+   <a href="#certificates" data-section="certificates">الشهادات</a>
+   <a href="#contact" data-section="contact">تواصل</a>
+  </nav>
+  <div class="controls">
+   <a class="language" href="en/index.html" lang="en"><svg class="icon globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
+   <button type="button" class="theme" aria-label="الوضع الفاتح" aria-pressed="false"><svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></button>
+   <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="القائمة"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </div>
+ </div>
+</header>
+<main id="main">
+ <section id="home" class="hero wrap"><div class="intro">
+  <div class="availability"><i></i>متاح للفرص المهنية</div>
+  <h1 class="type-field"><span>وسيم</span><canvas aria-hidden="true"></canvas></h1>
+  <h2>مصمّم تجربة وواجهة المستخدم</h2>
+  <p>خريج تفاعل الإنسان مع الحاسب. أصمّم خدمات رقمية متاحة للجميع، وأحوّل البيانات إلى لوحات سهلة القراءة.</p>
+  <div class="actions"><a href="#work" class="primary">استعرض أعمالي</a><a class="cv" href="assets/Waseem-CV.pdf" download="Waseem-CV.pdf"><svg class="icon file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2ZM14 2v6h6M8 12h8m-8 4h6"/></svg>تحميل السيرة الذاتية</a></div>
+ </div>
+ <div class="art">
+  <div class="halo"></div><div class="stardust" aria-hidden="true">
+  <svg width="100%" height="100%" viewBox="0 0 600 600" fill="currentColor">
+  <circle cx="300.0" cy="0.0" r="1.45" opacity="0.15"/><circle cx="382.2" cy="154.1" r=".8" opacity="0.52"/><circle cx="142.2" cy="308.2" r=".8" opacity="0.29"/><circle cx="521.0" cy="462.4" r=".8" opacity="0.66"/><circle cx="33.3" cy="20.5" r=".8" opacity="0.43"/><circle cx="591.3" cy="174.6" r=".8" opacity="0.20"/><circle cx="7.2" cy="328.7" r=".8" opacity="0.57"/><circle cx="571.1" cy="482.8" r=".8" opacity="0.34"/><circle cx="72.0" cy="40.9" r="1.45" opacity="0.71"/><circle cx="466.9" cy="195.1" r=".8" opacity="0.48"/><circle cx="207.5" cy="349.2" r=".8" opacity="0.25"/><circle cx="310.8" cy="503.3" r=".8" opacity="0.62"/><circle cx="371.7" cy="61.4" r=".8" opacity="0.39"/><circle cx="151.4" cy="215.5" r=".8" opacity="0.16"/><circle cx="513.7" cy="369.7" r=".8" opacity="0.53"/><circle cx="38.1" cy="523.8" r=".8" opacity="0.30"/><circle cx="589.3" cy="81.9" r="1.45" opacity="0.67"/><circle cx="6.1" cy="236.0" r=".8" opacity="0.44"/><circle cx="575.2" cy="390.1" r=".8" opacity="0.21"/><circle cx="65.3" cy="544.2" r=".8" opacity="0.58"/><circle cx="475.7" cy="102.4" r=".8" opacity="0.35"/><circle cx="197.3" cy="256.5" r=".8" opacity="0.72"/><circle cx="321.6" cy="410.6" r=".8" opacity="0.49"/><circle cx="361.2" cy="564.7" r=".8" opacity="0.26"/><circle cx="160.8" cy="122.8" r="1.45" opacity="0.63"/><circle cx="506.1" cy="276.9" r=".8" opacity="0.40"/><circle cx="43.3" cy="431.1" r=".8" opacity="0.17"/><circle cx="587.0" cy="585.2" r=".8" opacity="0.54"/><circle cx="5.4" cy="143.3" r=".8" opacity="0.31"/><circle cx="578.9" cy="297.4" r=".8" opacity="0.68"/><circle cx="58.9" cy="451.5" r=".8" opacity="0.45"/><circle cx="484.2" cy="9.7" r=".8" opacity="0.22"/><circle cx="187.2" cy="163.8" r="1.45" opacity="0.59"/><circle cx="332.4" cy="317.9" r=".8" opacity="0.36"/><circle cx="350.6" cy="472.0" r=".8" opacity="0.73"/><circle cx="170.5" cy="30.1" r=".8" opacity="0.50"/><circle cx="498.2" cy="184.2" r=".8" opacity="0.27"/><circle cx="48.8" cy="338.4" r=".8" opacity="0.64"/><circle cx="584.4" cy="492.5" r=".8" opacity="0.41"/><circle cx="5.0" cy="50.6" r=".8" opacity="0.18"/><circle cx="582.2" cy="204.7" r="1.45" opacity="0.55"/><circle cx="52.8" cy="358.8" r=".8" opacity="0.32"/><circle cx="492.5" cy="513.0" r=".8" opacity="0.69"/><circle cx="177.3" cy="71.1" r=".8" opacity="0.46"/><circle cx="343.1" cy="225.2" r=".8" opacity="0.23"/><circle cx="339.9" cy="379.3" r=".8" opacity="0.60"/><circle cx="180.3" cy="533.4" r=".8" opacity="0.37"/><circle cx="490.1" cy="91.5" r=".8" opacity="0.74"/><circle cx="54.6" cy="245.7" r="1.45" opacity="0.51"/><circle cx="581.3" cy="399.8" r=".8" opacity="0.28"/><circle cx="5.1" cy="553.9" r=".8" opacity="0.65"/><circle cx="585.2" cy="112.0" r=".8" opacity="0.42"/><circle cx="47.1" cy="266.1" r=".8" opacity="0.19"/><circle cx="500.6" cy="420.3" r=".8" opacity="0.56"/><circle cx="167.6" cy="574.4" r=".8" opacity="0.33"/><circle cx="353.8" cy="132.5" r=".8" opacity="0.70"/><circle cx="329.2" cy="286.6" r="1.45" opacity="0.47"/><circle cx="190.2" cy="440.7" r=".8" opacity="0.24"/><circle cx="481.7" cy="594.8" r=".8" opacity="0.61"/><circle cx="60.8" cy="153.0" r=".8" opacity="0.38"/><circle cx="577.8" cy="307.1" r=".8" opacity="0.15"/><circle cx="5.5" cy="461.2" r=".8" opacity="0.52"/><circle cx="587.8" cy="19.3" r=".8" opacity="0.29"/><circle cx="41.7" cy="173.4" r=".8" opacity="0.66"/><circle cx="508.4" cy="327.6" r="1.45" opacity="0.43"/><circle cx="158.0" cy="481.7" r=".8" opacity="0.20"/><circle cx="364.4" cy="39.8" r=".8" opacity="0.57"/><circle cx="318.4" cy="193.9" r=".8" opacity="0.34"/><circle cx="200.3" cy="348.0" r=".8" opacity="0.71"/><circle cx="473.1" cy="502.1" r=".8" opacity="0.48"/><circle cx="67.3" cy="60.3" r=".8" opacity="0.25"/><circle cx="574.0" cy="214.4" r=".8" opacity="0.62"/><circle cx="6.4" cy="368.5" r="1.45" opacity="0.39"/><circle cx="590.0" cy="522.6" r=".8" opacity="0.16"/><circle cx="36.6" cy="80.7" r=".8" opacity="0.53"/><circle cx="515.9" cy="234.9" r=".8" opacity="0.30"/><circle cx="148.6" cy="389.0" r=".8" opacity="0.67"/><circle cx="374.9" cy="543.1" r=".8" opacity="0.44"/><circle cx="307.6" cy="101.2" r=".8" opacity="0.21"/><circle cx="210.6" cy="255.3" r=".8" opacity="0.58"/><circle cx="464.2" cy="409.4" r="1.45" opacity="0.35"/><circle cx="74.1" cy="563.6" r=".8" opacity="0.72"/><circle cx="569.8" cy="121.7" r=".8" opacity="0.49"/><circle cx="7.6" cy="275.8" r=".8" opacity="0.26"/><circle cx="591.8" cy="429.9" r=".8" opacity="0.63"/><circle cx="31.9" cy="584.0" r=".8" opacity="0.40"/><circle cx="523.1" cy="142.1" r=".8" opacity="0.17"/><circle cx="139.4" cy="296.3" r=".8" opacity="0.54"/><circle cx="385.3" cy="450.4" r="1.45" opacity="0.31"/><circle cx="296.8" cy="8.5" r=".8" opacity="0.68"/><circle cx="220.9" cy="162.6" r=".8" opacity="0.45"/><circle cx="455.1" cy="316.7" r=".8" opacity="0.22"/><circle cx="81.2" cy="470.9" r=".8" opacity="0.59"/><circle cx="565.3" cy="29.0" r=".8" opacity="0.36"/><circle cx="9.3" cy="183.1" r=".8" opacity="0.73"/><circle cx="593.2" cy="337.2" r=".8" opacity="0.50"/><circle cx="27.6" cy="491.3" r="1.45" opacity="0.27"/><circle cx="530.1" cy="49.4" r=".8" opacity="0.64"/><circle cx="130.5" cy="203.6" r=".8" opacity="0.41"/><circle cx="395.6" cy="357.7" r=".8" opacity="0.18"/><circle cx="286.0" cy="511.8" r=".8" opacity="0.55"/><circle cx="231.4" cy="69.9" r=".8" opacity="0.32"/><circle cx="445.8" cy="224.0" r=".8" opacity="0.69"/><circle cx="88.6" cy="378.2" r=".8" opacity="0.46"/><circle cx="560.4" cy="532.3" r="1.45" opacity="0.23"/><circle cx="11.3" cy="90.4" r=".8" opacity="0.60"/><circle cx="594.2" cy="244.5" r=".8" opacity="0.37"/><circle cx="23.6" cy="398.6" r=".8" opacity="0.74"/><circle cx="536.7" cy="552.7" r=".8" opacity="0.51"/><circle cx="121.7" cy="110.9" r=".8" opacity="0.28"/><circle cx="405.7" cy="265.0" r=".8" opacity="0.65"/><circle cx="275.2" cy="419.1" r=".8" opacity="0.42"/><circle cx="242.0" cy="573.2" r="1.45" opacity="0.19"/><circle cx="436.3" cy="131.3" r=".8" opacity="0.56"/><circle cx="96.2" cy="285.5" r=".8" opacity="0.33"/><circle cx="555.1" cy="439.6" r=".8" opacity="0.70"/><circle cx="13.7" cy="593.7" r=".8" opacity="0.47"/><circle cx="594.8" cy="151.8" r=".8" opacity="0.24"/><circle cx="20.0" cy="305.9" r=".8" opacity="0.61"/><circle cx="543.0" cy="460.0" r=".8" opacity="0.38"/><circle cx="113.3" cy="18.2" r="1.45" opacity="0.15"/><circle cx="415.8" cy="172.3" r=".8" opacity="0.52"/><circle cx="264.4" cy="326.4" r=".8" opacity="0.29"/><circle cx="252.6" cy="480.5" r=".8" opacity="0.66"/><circle cx="426.6" cy="38.6" r=".8" opacity="0.43"/><circle cx="104.2" cy="192.8" r=".8" opacity="0.20"/><circle cx="549.5" cy="346.9" r=".8" opacity="0.57"/><circle cx="16.5" cy="501.0" r=".8" opacity="0.34"/><circle cx="595.0" cy="59.1" r="1.45" opacity="0.71"/><circle cx="16.8" cy="213.2" r=".8" opacity="0.48"/><circle cx="548.9" cy="367.3" r=".8" opacity="0.25"/><circle cx="105.0" cy="521.5" r=".8" opacity="0.62"/><circle cx="425.6" cy="79.6" r=".8" opacity="0.39"/><circle cx="253.7" cy="233.7" r=".8" opacity="0.16"/><circle cx="263.3" cy="387.8" r=".8" opacity="0.53"/><circle cx="416.8" cy="541.9" r=".8" opacity="0.30"/><circle cx="112.4" cy="100.0" r="1.45" opacity="0.67"/><circle cx="543.6" cy="254.2" r=".8" opacity="0.44"/><circle cx="19.7" cy="408.3" r=".8" opacity="0.21"/><circle cx="594.8" cy="562.4" r=".8" opacity="0.58"/><circle cx="14.0" cy="120.5" r=".8" opacity="0.35"/><circle cx="554.6" cy="274.6" r=".8" opacity="0.72"/><circle cx="97.0" cy="428.8" r=".8" opacity="0.49"/><circle cx="435.3" cy="582.9" r=".8" opacity="0.26"/><circle cx="243.1" cy="141.0" r="1.45" opacity="0.63"/><circle cx="274.1" cy="295.1" r=".8" opacity="0.40"/></svg>
+  <svg aria-hidden="true" class="sparkle" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0C21.8 14.6 25.4 18.2 40 20 25.4 21.8 21.8 25.4 20 40 18.2 25.4 14.6 21.8 0 20 14.6 18.2 18.2 14.6 20 0Z"/></svg><svg aria-hidden="true" class="sparkle" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0C21.8 14.6 25.4 18.2 40 20 25.4 21.8 21.8 25.4 20 40 18.2 25.4 14.6 21.8 0 20 14.6 18.2 18.2 14.6 20 0Z"/></svg><svg aria-hidden="true" class="sparkle" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0C21.8 14.6 25.4 18.2 40 20 25.4 21.8 21.8 25.4 20 40 18.2 25.4 14.6 21.8 0 20 14.6 18.2 18.2 14.6 20 0Z"/></svg></div><div class="drift"><img class="portrait" src="assets/portrait.webp" alt="وسيم" fetchpriority="high" draggable="false" width="1254" height="1254"></div>
+ </div></section>
+ <section id="work" class="wrap block">
+  <div class="work-head">
+   <h2>مختارات من أعمالي</h2>
+   <div class="filters" role="group" aria-label="تصفية المشاريع">
+    <button data-filter="all" aria-pressed="true">الكل</button>
+    <button data-filter="design" aria-pressed="false">تصميم التجربة</button>
+    <button data-filter="data" aria-pressed="false">تحليل البيانات</button>
+   </div>
+  </div>
+  <div class="projects"><a class="project assll" href="projects/assll.html" data-kind="design" data-reveal>
+  <div class="cover"><img src="assets/assll-cover.webp" alt="" loading="eager" decoding="async"></div>
+  <div class="info">
+  <small>تصميم تجربة المستخدم · <bdi>Figma</bdi></small>
+  <h3><bdi>ASSLL</bdi></h3>
+  <p>المكتبة المتحركة للغة الإشارة السعودية</p>
+  <div class="note"><svg class="icon award" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5q0 7-6 7T6 8ZM6 5H2q0 6 5 6M18 5h4q0 6-5 6m-5 4v5m-4 1h8"/></svg>المركز الأول في معرض إنجاز 2026 · مسار HCI</div>
+  <span class="read">عرض المشروع</span>
+  </div>
+ </a>
+<a class="project aalam" href="projects/aalam.html" data-kind="design" data-reveal>
+  <div class="cover"><img src="assets/aalam-cover.webp" alt="" loading="eager" decoding="async"></div>
+  <div class="info">
+  <small>تصميم تجربة المستخدم · <bdi>Figma</bdi></small>
+  <h3><bdi>عِلم</bdi></h3>
+  <p>منصّة تعليمية للجوال والكمبيوتر</p>
+  <div class="note">تصميم وفق كود المنصات لهيئة الحكومة الرقمية</div>
+  <span class="read">عرض المشروع</span>
+  </div>
+ </a>
+<a class="project habitmate" href="projects/habitmate.html" data-kind="design" data-reveal>
+  <div class="cover"><img src="assets/habitmate-cover.webp" alt="" loading="eager" decoding="async"></div>
+  <div class="info">
+  <small>تصميم تجربة المستخدم · <bdi>Figma</bdi></small>
+  <h3><bdi>Habit Mate</bdi></h3>
+  <p>بناء العادات ومتابعة الإقلاع عنها</p>
+  
+  <span class="read">عرض المشروع</span>
+  </div>
+ </a>
+<a class="project heart-attack" href="projects/heart-attack.html" data-kind="data" data-reveal>
+  <div class="cover"><img src="assets/heart-attack.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="info">
+  <small>تحليل البيانات · <bdi>Python</bdi></small>
+  <h3><bdi>مخاطر النوبات القلبية</bdi></h3>
+  <p>تحليل بيانات صحية باستخدام Power BI</p>
+  
+  <span class="read">عرض المشروع</span>
+  </div>
+ </a>
+<a class="project graduates" href="projects/graduates.html" data-kind="data" data-reveal>
+  <div class="cover"><img src="assets/graduates.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="info">
+  <small>تحليل البيانات · <bdi>Microsoft Excel</bdi></small>
+  <h3><bdi>خريجو جامعة أم القرى</bdi></h3>
+  <p>لوحة تفاعلية لبيانات الخريجين في Excel</p>
+  <div class="note">وفق الهوية البصرية لجامعة أم القرى</div>
+  <span class="read">عرض المشروع</span>
+  </div>
+ </a></div>
+  <span id="count" class="sr" role="status"></span>
+ </section>
+ <section id="about" class="wrap block split" data-reveal>
+  <h2>عني</h2>
+  <div>
+   <p class="statement">أحبّ ألاحظ وين يتوقّف الشخص وهو يستخدم الواجهة. أحيانًا يكون الحل في كلمة أو ترتيب خطوة.</p>
+   <p>درست تفاعل الإنسان مع الحاسب في جامعة أم القرى بمكة، وتخرّجت عام 2026. في مشروع تخرّجي اختبرت مع فريقي طريقة لعرض لغة الإشارة السعودية داخل الخدمات الرقمية. وأثناء تدريبي في جامعة الملك عبدالعزيز عملت على تحليل البيانات وتصميم لوحات المعلومات.</p>
+   <h3 class="skills">المهارات والأدوات</h3>
+   <details><summary>التصميم والبحث<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p><bdi>تصميم UX/UI</bdi> · <bdi>أبحاث المستخدم</bdi> · <bdi>المخططات الأولية</bdi> · <bdi>النمذجة التفاعلية</bdi> · <bdi>اختبار قابلية الاستخدام</bdi> · <bdi>إمكانية الوصول</bdi> · <bdi>أنظمة التصميم</bdi> · <bdi>Figma</bdi> · <bdi>Framer</bdi> · <bdi>Spline</bdi></p></details>
+   <details><summary>تحليل البيانات<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p><bdi>Microsoft Excel</bdi> · <bdi>Power BI</bdi> · <bdi>تنظيف البيانات</bdi> · <bdi>تصور البيانات</bdi> · <bdi>لوحات المعلومات</bdi> · <bdi>SQL</bdi> · <bdi>Python</bdi></p></details>
+   <details><summary>تطوير البرمجيات<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p><bdi>HTML</bdi> · <bdi>CSS</bdi> · <bdi>JavaScript</bdi> · <bdi>Java</bdi> · <bdi>Flutter / Dart</bdi> · <bdi>Git</bdi> · <bdi>GitHub</bdi></p></details>
+   <details><summary>أساسيات DevOps<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p><bdi>Linux</bdi> · <bdi>Docker</bdi> · <bdi>GitLab</bdi> · <bdi>أساسيات CI/CD</bdi> · <bdi>أساسيات الشبكات</bdi> · <bdi>أساسيات الحوسبة السحابية</bdi></p></details>
+  </div>
+ </section>
+ <section id="experience" class="wrap block split" data-reveal>
+  <h2>الخبرات</h2>
+  <div><article class="job"><div><h3>جامعة الملك عبدالعزيز</h3><span>فبراير – مايو 2025</span></div><strong>تدريب تعاوني في تحليل البيانات · جدة</strong><p>نظّفت البيانات وحلّلتها في مكتب إدارة البيانات باستخدام Excel وSQL وPython، وبنيت تقارير ولوحات تفاعلية في Power BI.</p></article>
+  <article class="job"><div><h3>طيران ناس</h3><span>مايو – يوليو 2022</span></div><strong>إدخال البيانات · موسم الحج</strong><p>أدخلت بيانات الحجاج في Excel، وراجعت دقّة السجلّات ولخّصتها لفريق العمليات اليومية.</p></article></div>
+ </section>
+ <section id="certificates" class="wrap block split" data-reveal>
+  <h2>الشهادات</h2>
+  <div class="cert-list">
+   <button class="cert" data-src="assets/certKAU.webp" data-label="إدارة البيانات وتحليلها"><span><bdi>إدارة البيانات وتحليلها</bdi><small>جامعة الملك عبدالعزيز · 3 أشهر</small></span><span>فبراير – مايو 2025</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   <button class="cert" data-src="assets/certStatistics.webp" data-label="الإحصاء وExcel"><span><bdi>الإحصاء وExcel</bdi><small>Udemy · 57 ساعة</small></span><span>18 يوليو 2026</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   <button class="cert" data-src="assets/certPowerBI.webp" data-label="إتقان Power BI من الصفر"><span><bdi>إتقان Power BI من الصفر</bdi><small>Udemy · 6.5 ساعات</small></span><span>26 أبريل 2025</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   <button class="cert" data-src="assets/certPivot.webp" data-label="تحليل البيانات – الجداول المحورية"><span><bdi>تحليل البيانات – الجداول المحورية</bdi><small>Udemy · ساعتان</small></span><span>4 مارس 2025</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   <button class="cert" data-src="assets/certExcel.webp" data-label="Excel – الصيغ والدوال"><span><bdi>Excel – الصيغ والدوال</bdi><small>Udemy · ساعتان</small></span><span>21 أبريل 2025</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   <button class="cert" data-src="assets/certDocker101.webp" data-label="Docker101"><span><bdi>Docker101</bdi><small>سطر · أكاديمية طويق · ساعتان</small></span><span>13 ديسمبر 2026</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   <button class="cert" data-src="assets/certDocker102.webp" data-label="Docker102"><span><bdi>Docker102</bdi><small>سطر · أكاديمية طويق · ساعة واحدة</small></span><span>19 ديسمبر 2026</span><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+  </div>
+ </section>
+</main>
+<footer id="contact">
+ <div class="wrap">
+  <div class="reach">
+   <div>
+    <h2>خلّنا نتواصل<span>.</span></h2>
+    <div class="mail"><a dir="ltr" href="mailto:waseemkhen82@gmail.com">waseemkhen82@gmail.com</a>
+     <button class="copy" aria-label="نسخ البريد" data-email="waseemkhen82@gmail.com"><svg class="icon copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg></button><span role="status"></span>
     </div>
-
+   </div>
+   <div class="social">
+    <a href="https://www.linkedin.com/in/waseem-khan-139874270" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/waseeem1126" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://wa.me/966541342419" target="_blank" rel="noopener">واتساب</a>
+   </div>
+  </div>
+  <div class="footline"><span>© 2026 وسيم</span><a class="cv" href="assets/Waseem-CV.pdf" download="Waseem-CV.pdf"><svg class="icon file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2ZM14 2v6h6M8 12h8m-8 4h6"/></svg>تحميل السيرة الذاتية</a><a href="#home">لأعلى الصفحة</a></div>
+ </div>
+</footer>
+<dialog aria-labelledby="caption">
+ <div class="lightbar"><h2 id="caption"></h2><button class="dismiss" aria-label="إغلاق"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+ <div class="viewer"></div>
+ <div class="pager"><button data-step="-1">السابقة</button><span dir="ltr"></span><button data-step="1">التالية</button></div>
+</dialog>
 </body>
-
 </html>

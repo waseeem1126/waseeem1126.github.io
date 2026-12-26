@@ -1,365 +1,103 @@
-
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<!doctype html>
+<html data-edition="athar" data-theme="dark" lang="ar" dir="rtl">
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1"
-    >
-
-    <meta name="theme-color" content="#09090b">
-
-    <meta
-        name="description"
-        content="Animated Saudi Sign Language Library — Award-winning graduation project focused on accessibility and human-computer interaction."
-    >
-
-    <title>ASSLL | Waseem Khan</title>
-
-    <style>
-
-        /* ASSLL Project Cover */
-
-        body[data-project="assll"] .detail-cover.assll {
-            width: 100%;
-            height: auto;
-            padding: 0;
-            overflow: hidden;
-            border-radius: 20px;
-            background: #101819;
-            border: 1px solid rgba(255,255,255,0.1);
-        }
-
-        body[data-project="assll"] .detail-cover.assll img {
-            display: block;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-        }
-
-        /* Final Demo Section */
-
-        body[data-project="assll"] .v3-demo-section {
-            margin-top: 70px;
-            margin-bottom: 40px;
-        }
-
-        body[data-project="assll"] .v3-demo-preview {
-            padding: 0;
-            overflow: hidden;
-            border-radius: 18px;
-            background: #101819;
-        }
-
-        body[data-project="assll"] .v3-demo-preview img {
-            display: block;
-            width: 100%;
-            height: auto;
-            max-height: none;
-            object-fit: contain;
-        }
-
-        body[data-project="assll"] .v3-demo-card {
-            max-width: 950px;
-            margin-inline: auto;
-            transition:
-                transform 0.3s ease,
-                box-shadow 0.3s ease,
-                border-color 0.3s ease;
-        }
-
-        body[data-project="assll"] .v3-demo-card:hover {
-            transform: translateY(-5px);
-            border-color: rgba(185,149,255,0.7);
-            box-shadow:
-                0 15px 40px rgba(0,0,0,0.45),
-                0 5px 35px rgba(145,81,238,0.25);
-        }
-
-        @media (max-width: 600px) {
-
-            body[data-project="assll"] .v3-demo-section {
-                margin-top: 40px;
-                margin-bottom: 24px;
-            }
-
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            body[data-project="assll"] .v3-demo-card {
-                transition: none;
-            }
-
-        }
-
-    </style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASSLL | وسيم</title>
+  <meta name="description" content="كيف يقرأ مستخدم أصمّ تعليمات خدمة إلكترونية بلغة الإشارة من دون أن يغادر الصفحة؟ صمّمنا مكتبة تُتيح عرض الإشارة بجوار النص نفسه.">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="../en/projects/assll.html">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ws8-athar')||'dark'}catch{}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../app.js"></script>
 </head>
-
-<body data-project="assll">
-
-    <div id="app">
-
-        <noscript>
-            Please enable JavaScript to explore this project.
-        </noscript>
-
+<body>
+<a class="skip" href="#main">انتقل للمحتوى</a>
+<header class="bar">
+ <div class="wrap bar-in">
+  <a class="brand" href="../index.html#home" aria-label="وسيم · الرئيسية"><svg aria-hidden="true" class="sparkle" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0C21.8 14.6 25.4 18.2 40 20 25.4 21.8 21.8 25.4 20 40 18.2 25.4 14.6 21.8 0 20 14.6 18.2 18.2 14.6 20 0Z"/></svg><b>وسيم</b></a>
+  <nav id="navigation" aria-label="التنقل الرئيسي">
+   <a href="../index.html#home" data-section="home">الرئيسية</a>
+   <a href="../index.html#work" data-section="work" aria-current="location">المشاريع</a>
+   <a href="../index.html#about" data-section="about">عني</a>
+   <a href="../index.html#experience" data-section="experience">الخبرات</a>
+   <a href="../index.html#certificates" data-section="certificates">الشهادات</a>
+   <a href="../index.html#contact" data-section="contact">تواصل</a>
+  </nav>
+  <div class="controls">
+   <a class="language" href="../en/projects/assll.html" lang="en"><svg class="icon globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
+   <button type="button" class="theme" aria-label="الوضع الفاتح" aria-pressed="false"><svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></button>
+   <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="القائمة"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </div>
+ </div>
+</header>
+<main id="main">
+ <article class="case wrap assll">
+  <div class="breadcrumb"><a href="../index.html#work">العودة للمشاريع</a><span>تصميم تجربة المستخدم</span></div>
+  <div class="case-head">
+   <div><p>مشروع التخرّج · جامعة أم القرى · 2026</p><h1><bdi>ASSLL</bdi></h1><h2>المكتبة المتحركة للغة الإشارة السعودية</h2><div class="note"><svg class="icon award" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v5q0 7-6 7T6 8ZM6 5H2q0 6 5 6M18 5h4q0 6-5 6m-5 4v5m-4 1h8"/></svg>المركز الأول في معرض إنجاز 2026 · مسار HCI</div></div>
+   <div><p>كيف يقرأ مستخدم أصمّ تعليمات خدمة إلكترونية بلغة الإشارة من دون أن يغادر الصفحة؟ صمّمنا مكتبة تُتيح عرض الإشارة بجوار النص نفسه.</p><span class="tools" dir="ltr">Figma, Framer, Spline, SVG</span></div>
+  </div>
+  <div class="splash"><button class="enlarge" type="button" aria-label="تكبير · المكتبة المتحركة للغة الإشارة السعودية"><img src="../assets/assll-cover.webp" alt="المكتبة المتحركة للغة الإشارة السعودية" loading="eager" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+  
+  <section class="split story" data-reveal><h2>من النص إلى الإشارة</h2><p>تختلف بنية لغة الإشارة السعودية عن بنية العربية المكتوبة. ركّزنا على ما يحتاجه المستخدم لفهم الخطوة التالية في الخدمة، ودرسنا كيف يمكن إظهار التفسير داخل الصفحة من دون حجب الحقول والأزرار.</p></section>
+  <section class="split story" data-reveal><h2>واجهتان لنفس الخدمة</h2><p>يبحث المطوّر في المكتبة عن الإشارة المناسبة للسياق، ثم ينسخ كود التضمين. أمّا المستخدم فيشغّل الإشارات داخل الخدمة، ويتابع التفسير في لوحة جانبية على الكمبيوتر أو في مساحة مخصّصة على الجوال.</p></section>
+  <section class="split story" data-reveal><h2>مشاركتي في التصميم</h2><p>شاركت في أبحاث المستخدم وتحليل الحلول المتاحة. رسمت مسارات الاستخدام والواجهات الأولية، وصمّمت النماذج التفاعلية على Figma وFramer. وساهمت في دمج الإشارات المتحركة واختبار قابلية الاستخدام مع الفريق.</p></section>
+  <section class="split story" data-reveal><h2>التجربة مع المستخدمين</h2><p>أجرينا الاختبارات في مختبرات الابتكار التابعة لهيئة الحكومة الرقمية بالرياض. استخدمنا الملاحظات لتحسين وضوح الإشارات وطريقة عرضها. بلغ متوسط رضا المشاركين 4 من 5 وفقًا لملصق المشروع.</p></section>
+  <section class="gallery" data-reveal aria-roledescription="معرض صور" aria-label="من المشروع">
+ <div class="gallery-top"><h2>من المشروع</h2>
+ <button class="auto" type="button"><span aria-hidden="true"></span><b></b></button></div>
+ <div class="film">
+  <figure class="scene selected" data-slide="0"><button class="enlarge" type="button" aria-label="تكبير · تصفّح الإشارات حسب الفئة"><img src="../assets/assll-demo.webp" alt="تصفّح الإشارات حسب الفئة" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>تصفّح الإشارات حسب الفئة</figcaption></figure>
+  <figure class="scene" data-slide="1"><button class="enlarge" type="button" aria-label="تكبير · التفسير داخل صفحة الخدمة"><img src="../assets/assll-desktop.webp" alt="التفسير داخل صفحة الخدمة" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>التفسير داخل صفحة الخدمة</figcaption></figure>
+  <figure class="scene" data-slide="2"><button class="enlarge" type="button" aria-label="تكبير · لوحة التفسير على الكمبيوتر"><img src="../assets/assll-interpreter.webp" alt="لوحة التفسير على الكمبيوتر" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>لوحة التفسير على الكمبيوتر</figcaption></figure>
+  <figure class="scene" data-slide="3"><button class="enlarge" type="button" aria-label="تكبير · مكتبة الإشارات على الجوال"><img src="../assets/assll-mobile.webp" alt="مكتبة الإشارات على الجوال" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>مكتبة الإشارات على الجوال</figcaption></figure>
+  <figure class="scene" data-slide="4"><button class="enlarge" type="button" aria-label="تكبير · استخدام التفسير على الجوال"><img src="../assets/assll-live.webp" alt="استخدام التفسير على الجوال" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>استخدام التفسير على الجوال</figcaption></figure>
+  <figure class="scene" data-slide="5"><button class="enlarge" type="button" aria-label="تكبير · هوية المكتبة"><img src="../assets/assllLogo.webp" alt="هوية المكتبة" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>هوية المكتبة</figcaption></figure>
+  <figure class="scene" data-slide="6"><button class="enlarge" type="button" aria-label="تكبير · ملصق المشروع ونتائج الاختبار"><img src="../assets/assllPoster.webp" alt="ملصق المشروع ونتائج الاختبار" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>ملصق المشروع ونتائج الاختبار</figcaption></figure>
+  <figure class="scene" data-slide="7"><button class="enlarge" type="button" aria-label="تكبير · جائزة أفضل مشروع تخرّج في مسار HCI"><img src="../assets/assllAward.webp" alt="جائزة أفضل مشروع تخرّج في مسار HCI" loading="lazy" decoding="async"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button><figcaption>جائزة أفضل مشروع تخرّج في مسار HCI</figcaption></figure>
+ </div>
+ <div class="film-nav">
+  <button type="button" data-slide-by="-1">السابقة</button>
+  <div class="positions"><button type="button" aria-label="1 · تصفّح الإشارات حسب الفئة" data-index="0" aria-pressed="true"></button><button type="button" aria-label="2 · التفسير داخل صفحة الخدمة" data-index="1" aria-pressed="false"></button><button type="button" aria-label="3 · لوحة التفسير على الكمبيوتر" data-index="2" aria-pressed="false"></button><button type="button" aria-label="4 · مكتبة الإشارات على الجوال" data-index="3" aria-pressed="false"></button><button type="button" aria-label="5 · استخدام التفسير على الجوال" data-index="4" aria-pressed="false"></button><button type="button" aria-label="6 · هوية المكتبة" data-index="5" aria-pressed="false"></button><button type="button" aria-label="7 · ملصق المشروع ونتائج الاختبار" data-index="6" aria-pressed="false"></button><button type="button" aria-label="8 · جائزة أفضل مشروع تخرّج في مسار HCI" data-index="7" aria-pressed="false"></button></div>
+  <span class="counter" dir="ltr"></span>
+  <button type="button" data-slide-by="1">التالية</button>
+ </div></section>
+  <section class="split story" data-reveal><h2>فريق العمل</h2><div><p><bdi>Abdulrazzag Esam AlJifri</bdi> · <bdi>Oubydiallah Fawzi Abumansour</bdi> · <bdi>Rashed Nasir AlOtaibi</bdi> · <bdi>Ali Yahya AlFaifi</bdi> · <bdi>Rayan Ali Fallatah</bdi></p><p>بإشراف د. محمد ج. الغامدي — عميد كلية الحاسب الآلي</p></div></section>
+  <section class="demo" data-reveal>
+ <a class="demo-card" href="https://assll.framer.website" target="_blank" rel="noopener noreferrer">
+  <div class="demo-top"><h2>جرّب المكتبة</h2>
+   <span class="demo-icon"><svg viewBox="0 0 20 30" width="20" height="28" aria-hidden="true"><path d="M0 0H20V10H10L0 0ZM0 10H10L20 20H10V30L0 20Z" fill="currentColor"/></svg></span></div>
+  <div class="demo-screen"><img src="../assets/assll-demo.webp" alt="معاينة النموذج التفاعلي" loading="lazy" decoding="async">
+  <span class="launch" aria-hidden="true"><svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor"><path d="M9 6c0-1.8 1.3-2.4 3-1.4l15 9.8q2.3 1.6 0 3.2l-15 9.8q-3 1.8-3-1.4Z"/></svg></span></div>
+  <div class="demo-foot"><bdi>ASSLL</bdi><span dir="ltr">Framer · Live demo</span></div>
+ </a></section>
+  <div class="case-end">
+   <a href="aalam.html">المشروع التالي · <bdi>عِلم</bdi></a>
+  </div>
+ </article>
+</main>
+<footer id="contact">
+ <div class="wrap">
+  <div class="reach">
+   <div>
+    <h2>خلّنا نتواصل<span>.</span></h2>
+    <div class="mail"><a dir="ltr" href="mailto:waseemkhen82@gmail.com">waseemkhen82@gmail.com</a>
+     <button class="copy" aria-label="نسخ البريد" data-email="waseemkhen82@gmail.com"><svg class="icon copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg></button><span role="status"></span>
     </div>
-
-    <script>
-
-        var portfolioRoot =
-            /\/projects\//i.test(location.pathname)
-                ? "../"
-                : "./";
-
-        (function () {
-
-            "use strict";
-
-            const app = document.getElementById("app");
-
-            const coverPath =
-                portfolioRoot + "assets/assll-cover.webp";
-
-            const demoPath =
-                portfolioRoot + "assets/assll-demo.webp";
-
-            const demoURL =
-                "https://assll.framer.website";
-
-
-            /* =====================================
-               UPDATE PROJECT IMAGES
-            ===================================== */
-
-            function loadImage(path, callback) {
-
-                const preload = new Image();
-
-                preload.onload = function () {
-                    callback(path);
-                };
-
-                preload.onerror = function () {
-                    console.warn(
-                        "ASSLL image not found:",
-                        path
-                    );
-                };
-
-                preload.src = path;
-
-            }
-
-
-            /* =====================================
-               UPDATE ASSLL PAGE
-            ===================================== */
-
-            function updateASSLLPage() {
-
-                const main = app.querySelector(".detail-page");
-
-                if (!main) return;
-
-                if (main.dataset.assllUpdated === "true") {
-                    return;
-                }
-
-                const cover =
-                    main.querySelector(".detail-cover.assll");
-
-                const demoSection =
-                    main.querySelector(".v3-demo-section");
-
-                if (!cover || !demoSection) return;
-
-                main.dataset.assllUpdated = "true";
-
-                const isArabic =
-                    document.documentElement.lang === "ar";
-
-
-                /* =================================
-                   CHANGE MAIN PROJECT COVER
-                ================================= */
-
-                const coverImage =
-                    cover.querySelector("img");
-
-                if (coverImage) {
-
-                    loadImage(coverPath, function (path) {
-
-                        if (!cover.isConnected) return;
-
-                        coverImage.src = path;
-
-                        coverImage.alt = isArabic
-                            ? "واجهات المكتبة المتحركة للغة الإشارة السعودية على الكمبيوتر والجوال"
-                            : "ASSLL responsive interfaces on desktop and mobile";
-
-                        if (
-                            window.PORTFOLIO &&
-                            window.PORTFOLIO.assets
-                        ) {
-
-                            window.PORTFOLIO.assets.assllNewCover =
-                                path;
-
-                            cover.dataset.image =
-                                "assllNewCover";
-
-                            cover.dataset.caption =
-                                coverImage.alt;
-
-                        }
-
-                    });
-
-                }
-
-
-                /* =================================
-                   CHANGE LIVE DEMO IMAGE
-                ================================= */
-
-                const demoCard =
-                    demoSection.querySelector(".v3-demo-card");
-
-                const demoImage =
-                    demoSection.querySelector(
-                        ".v3-demo-preview img"
-                    );
-
-                const demoHeading =
-                    demoSection.querySelector(
-                        ".v3-demo-heading h2"
-                    );
-
-                if (demoCard) {
-
-                    demoCard.href = demoURL;
-
-                    demoCard.target = "_blank";
-
-                    demoCard.rel =
-                        "noopener noreferrer";
-
-                }
-
-                if (demoHeading) {
-
-                    demoHeading.textContent = isArabic
-                        ? "جرّب المشروع"
-                        : "Check out the demo";
-
-                }
-
-                if (demoImage) {
-
-                    loadImage(demoPath, function (path) {
-
-                        if (!demoImage.isConnected) return;
-
-                        demoImage.src = path;
-
-                        demoImage.alt = isArabic
-                            ? "زيارة موقع المكتبة المتحركة للغة الإشارة السعودية"
-                            : "Visit the Animated Saudi Sign Language Library";
-
-                    });
-
-                }
-
-
-                /* =================================
-                   MOVE DEMO TO END OF PROJECT
-                ================================= */
-
-                const nextProject =
-                    main.querySelector(".next-project");
-
-                if (nextProject) {
-
-                    main.insertBefore(
-                        demoSection,
-                        nextProject
-                    );
-
-                } else {
-
-                    main.appendChild(demoSection);
-
-                }
-
-            }
-
-
-            /* =====================================
-               SYNC WITH LANGUAGE SWITCH
-            ===================================== */
-
-            let frame = 0;
-
-            function scheduleUpdate() {
-
-                if (frame) return;
-
-                frame = requestAnimationFrame(function () {
-
-                    frame = 0;
-
-                    updateASSLLPage();
-
-                });
-
-            }
-
-            const observer = new MutationObserver(
-                scheduleUpdate
-            );
-
-            observer.observe(app, {
-
-                childList: true,
-                subtree: true
-
-            });
-
-
-            /* =====================================
-               LOAD EXISTING PORTFOLIO SYSTEM
-            ===================================== */
-
-            const script =
-                document.createElement("script");
-
-            script.src =
-                portfolioRoot + "portfolio-v3.js";
-
-            script.onload = scheduleUpdate;
-
-            script.onerror = function () {
-
-                console.error(
-                    "portfolio-v3.js could not be loaded."
-                );
-
-            };
-
-            document.body.appendChild(script);
-
-        })();
-
-    </script>
-
+   </div>
+   <div class="social">
+    <a href="https://www.linkedin.com/in/waseem-khan-139874270" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/waseeem1126" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://wa.me/966541342419" target="_blank" rel="noopener">واتساب</a>
+   </div>
+  </div>
+  <div class="footline"><span>© 2026 وسيم</span><a class="cv" href="../assets/Waseem-CV.pdf" download="Waseem-CV.pdf"><svg class="icon file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2ZM14 2v6h6M8 12h8m-8 4h6"/></svg>تحميل السيرة الذاتية</a><a href="#main">لأعلى الصفحة</a></div>
+ </div>
+</footer>
+<dialog aria-labelledby="caption">
+ <div class="lightbar"><h2 id="caption"></h2><button class="dismiss" aria-label="إغلاق"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+ <div class="viewer"></div>
+ <div class="pager"><button data-step="-1">السابقة</button><span dir="ltr"></span><button data-step="1">التالية</button></div>
+</dialog>
 </body>
-
 </html>
